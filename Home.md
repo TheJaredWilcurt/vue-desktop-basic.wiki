@@ -13,6 +13,7 @@
 | babel-jest                     | Unit Testing | Plugin for Jest to handle transpiling .vue files for unit tests | [npm](https://www.npmjs.com/package/babel-jest)
 | babel-plugin-transform-runtime | Unit Testing | Plugin to reduce duplicate Babel helpers, used by Jest          | [npm](https://www.npmjs.com/package/babel-plugin-transform-runtime)
 | babel-preset-env               | Unit Testing | Plugin for Babel to set target environments                     | [documentation](https://babeljs.io/docs/en/babel-preset-env)
+| babel-preset-stage-2           | Unit Testing | Plugin for Babel to transpile EcmaScript in Stage 2 draft       | [documentation](https://babeljs.io/docs/en/babel-preset-stage-2.html)
 | eslint                         | Linting      | Tool for enforcing safer and more consistent JS code writing    | [website](https://eslint.org)
 | eslint-plugin-vue              | Linting      | Plugin for linting of the template/script section of .vue files | [npm](https://www.npmjs.com/package/eslint-plugin-vue)
 | jest                           | Unit Testing | Test runner for unit testing .js and .vue files                 | [website](https://jestjs.io)
